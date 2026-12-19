@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, I'm SwiftDune73 📝
 
-<!--
-**SwiftDune73/SwiftDune73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer who enjoys thrifting and gardening
 
-Here are some ideas to get you started:
+Security researcher | Haskell. Getting better at Rust. Into indie games. Native Croatian, learning Ukrainian. 🙌 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** Building a local-first app; Around Saudi Arabia; Exploring databases.
+
+**Who am I:** Test automation engineer · TypeScript & Node.js.
+
+**Toolbox:** TypeScript & Node.js, C++, TypeScript, React & Node.js, HTML & CSS, Kotlin & Android
+
+Always happy to talk shop.
